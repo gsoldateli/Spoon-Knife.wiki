@@ -1,3 +1,4 @@
-Welcome to the Spoon-Knife wiki!
-1. 1. 1. 1. 1. 1. C
+# Welcome to the Spoon-Knife wiki!
 ***
+
+Visit the (About)[about.md] page for more information!
